@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURORA GEMS | Fine Diamonds & Crystals</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              luxuryBlack: '#0B0B0B',
+              luxuryCharcoal: '#151515',
+              luxuryGraphite: '#1C1C1C',
+              luxuryGold: '#C9A24D',
+              luxuryGoldSoft: '#E6C67A',
+              luxuryWhite: '#EAEAEA',
+              luxuryGrey: '#555555',
+              luxuryAccent: '#1A1A1A',
+            },
+            backgroundImage: {
+              'luxury-dark': 'linear-gradient(135deg, #0B0B0B 0%, #1A1608 50%, #0B0B0B 100%)',
+              'luxury-light': 'linear-gradient(135deg, #FDFDFD 0%, #F0F0F0 100%)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;600;900&family=Noto+Sans+Arabic:wght@100;300;400;700&display=swap');
+      
+      :root {
+        --transition-speed: 0.8s;
+      }
+
+      /* Global smooth transitions for background, border, and color */
+      * {
+        transition-property: background-color, border-color, color, box-shadow, opacity, transform, backdrop-filter;
+        transition-duration: var(--transition-speed);
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        transition: background var(--transition-speed) cubic-bezier(0.4, 0, 0.2, 1), 
+                    background-color var(--transition-speed) cubic-bezier(0.4, 0, 0.2, 1), 
+                    color var(--transition-speed) cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      [dir="rtl"] body {
+        font-family: 'Noto Sans Arabic', sans-serif;
+      }
+
+      .ui-gold-block {
+        height: 80px;
+        width: 100%;
+        background: linear-gradient(to right, #C9A24D 0%, #0B0B0B 100%);
+        border-radius: 4px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        margin: 20px 0;
+        position: relative;
+        overflow: hidden;
+        border-left: 4px solid #C9A24D;
+      }
+
+      .light .ui-gold-block {
+        background: linear-gradient(to right, #C9A24D 0%, #1A1A1A 100%);
+        box-shadow: 0 10px 30px rgba(201, 162, 77, 0.25);
+      }
+
+      .dark .ui-gold-block {
+        box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+        background: linear-gradient(to right, #C9A24D 0%, #000000 100%);
+      }
+
+      .content-block {
+        border: 1px solid rgba(201, 162, 77, 0.15);
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(20px);
+      }
+
+      .dark .content-block {
+        border-color: rgba(201, 162, 77, 0.25);
+        background: rgba(11, 11, 11, 0.85);
+      }
+
+      .light .content-block {
+        border-color: rgba(0, 0, 0, 0.15);
+        background: #FFFFFF;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+      }
+
+      /* Gemstone Shapes */
+      .gem-diamond {
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(135deg, rgba(201, 162, 77, 0.3), rgba(139, 107, 33, 0.8));
+        clip-path: polygon(50% 0%, 100% 35%, 80% 100%, 20% 100%, 0% 35%);
+        border: 1px solid rgba(201, 162, 77, 0.5);
+      }
+
+      .gem-crystal {
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(135deg, rgba(201, 162, 77, 0.2), rgba(230, 198, 122, 0.7));
+        clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+        border: 1px solid rgba(201, 162, 77, 0.4);
+      }
+
+      .gem-quartz {
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(135deg, rgba(201, 162, 77, 0.1), rgba(201, 162, 77, 0.6));
+        clip-path: polygon(50% 0%, 80% 10%, 100% 35%, 100% 70%, 80% 90%, 50% 100%, 20% 90%, 0% 70%, 0% 35%, 20% 10%);
+        border: 1px solid rgba(201, 162, 77, 0.3);
+      }
+
+      .light .gem-diamond, .light .gem-crystal, .light .gem-quartz {
+        filter: drop-shadow(0 10px 15px rgba(201, 162, 77, 0.3));
+      }
+
+      .btn-luxury {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid #C9A24D;
+        color: #C9A24D;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        font-size: 0.75rem;
+        font-weight: 700;
+        transition: all 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+      }
+      
+      .light .btn-luxury {
+        background: #1A1A1A;
+        color: #C9A24D;
+        border-color: #1A1A1A;
+      }
+
+      .btn-luxury:hover {
+        background: #C9A24D;
+        color: #FFFFFF;
+      }
+
+      .light .btn-luxury:hover {
+        background: #C9A24D;
+        color: #000000;
+        border-color: #C9A24D;
+      }
+
+      .dark .btn-luxury:hover {
+        color: #0B0B0B;
+      }
+
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #C9A24D;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "react/jsx-runtime": "https://esm.sh/react@19.0.0/jsx-runtime",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0",
+    "framer-motion": "https://esm.sh/framer-motion@11.11.11?external=react,react-dom",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-luxury-light dark:bg-luxury-dark text-luxuryBlack dark:text-luxuryWhite selection:bg-luxuryGold selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
